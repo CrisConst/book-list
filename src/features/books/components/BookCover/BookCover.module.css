@@ -1,7 +1,10 @@
 .cover {
   display: block;
+  flex: none;
+  align-self: flex-start;
   width: 6rem;
   aspect-ratio: 2 / 3;
+  border-radius: calc(var(--radius) / 2);
   object-fit: cover;
 }
 
@@ -10,5 +13,10 @@
   display: grid;
   place-items: center;
   margin: 0;
+  padding: 0.5rem;
+  border: 1px dashed var(--color-control-border);
+  color: var(--color-text-muted);
+  background: var(--color-page);
+  font-size: 0.875rem;
   text-align: center;
 }

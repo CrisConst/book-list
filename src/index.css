@@ -1,0 +1,42 @@
+:root {
+  --color-page: #f1f5f9;
+  --color-surface: #ffffff;
+  --color-text: #0f172a;
+  --color-text-muted: #475569;
+  --color-border: #cbd5e1;
+  --color-control-border: #64748b;
+  --color-accent: #1d4ed8;
+  --color-accent-strong: #1e3a8a;
+  --color-on-accent: #ffffff;
+  --radius: 0.5rem;
+
+  color: var(--color-text);
+  background: var(--color-page);
+  font-family: system-ui, sans-serif;
+  line-height: 1.5;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+button {
+  font: inherit;
+  cursor: pointer;
+}
+
+:focus-visible {
+  outline: 3px solid var(--color-accent);
+  outline-offset: 2px;
+}
+
+/* Stops a class that sets display from showing an element marked as hidden. */
+[hidden] {
+  display: none !important;
+}

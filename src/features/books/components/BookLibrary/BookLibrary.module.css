@@ -10,6 +10,21 @@
   gap: 0.75rem 1rem;
 }
 
+.addButton {
+  min-height: 2.75rem;
+  padding: 0.5rem 1.25rem;
+  border: 1px solid transparent;
+  border-radius: var(--radius);
+  color: var(--color-on-accent);
+  background: var(--color-accent);
+  font-weight: 600;
+}
+
+.addButton:hover {
+  background: var(--color-accent-strong);
+}
+
 .status {
   margin: 0;
+  color: var(--color-text-muted);
 }

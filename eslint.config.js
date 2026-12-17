@@ -34,6 +34,15 @@ export default defineConfig([
       reactRefresh.configs.vite,
     ],
     languageOptions: { globals: globals.browser },
+    rules: {
+      'no-restricted-syntax': [
+        'error',
+        {
+          selector: "JSXAttribute[name.name='dangerouslySetInnerHTML']",
+          message: 'Render text through JSX so that React escapes it.',
+        },
+      ],
+    },
   },
   {
     files: ['src/**/*.test.{ts,tsx}'],

@@ -2,15 +2,15 @@
 
 Each stage ends with `npm run check` passing and one commit.
 
-| Stage | Scope                                           | Status  | Tests |
-| ----- | ----------------------------------------------- | ------- | ----- |
-| 1     | Project setup: Vite, TypeScript, ESLint, Vitest | Done    | 1     |
-| 2     | Book type, mock data, `useBooks` hook           | Done    | 6     |
-| 3     | `BookCover` and image URL checks                | Done    | 28    |
-| 4     | `BookItem` and description toggle               | Done    | 38    |
-| 5     | `BookList`, `BookLibrary` and add button        | Done    | 47    |
-| 6     | Styling and WCAG 2.2 AA                         | Done    | 47    |
-| 7     | Security policy, CI, coverage threshold, README | Pending |       |
+| Stage | Scope                                           | Status | Tests |
+| ----- | ----------------------------------------------- | ------ | ----- |
+| 1     | Project setup: Vite, TypeScript, ESLint, Vitest | Done   | 1     |
+| 2     | Book type, mock data, `useBooks` hook           | Done   | 6     |
+| 3     | `BookCover` and image URL checks                | Done   | 28    |
+| 4     | `BookItem` and description toggle               | Done   | 38    |
+| 5     | `BookList`, `BookLibrary` and add button        | Done   | 47    |
+| 6     | Styling and WCAG 2.2 AA                         | Done   | 47    |
+| 7     | Security policy, CI, coverage threshold, README | Done   | 47    |
 
 "Tests" is the running total after the stage.
 

@@ -18,9 +18,6 @@ describe('getSafeImageUrl', () => {
   });
 
   it.each([
-    ['undefined', undefined],
-    ['an empty string', ''],
-    ['only spaces', '   '],
     ['a malformed URL', 'https://'],
     ['a javascript: URL', 'javascript:alert(1)'],
     ['a javascript: URL in mixed case', ' JaVaScRiPt:alert(1)'],

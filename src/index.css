@@ -27,16 +27,14 @@ body {
 }
 
 button {
+  min-height: 2.75rem;
+  border-radius: var(--radius);
   font: inherit;
+  font-weight: 600;
   cursor: pointer;
 }
 
 :focus-visible {
   outline: 3px solid var(--color-accent);
   outline-offset: 2px;
-}
-
-/* Stops a class that sets display from showing an element marked as hidden. */
-[hidden] {
-  display: none !important;
 }

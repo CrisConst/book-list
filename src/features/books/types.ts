@@ -5,5 +5,4 @@ export interface Book {
   readonly imageUrl?: string;
 }
 
-/** A book before it joins the list: the id is assigned when it is added. */
 export type NewBook = Omit<Book, 'id'>;

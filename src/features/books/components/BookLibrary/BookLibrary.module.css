@@ -11,13 +11,10 @@
 }
 
 .addButton {
-  min-height: 2.75rem;
   padding: 0.5rem 1.25rem;
   border: 1px solid transparent;
-  border-radius: var(--radius);
   color: var(--color-on-accent);
   background: var(--color-accent);
-  font-weight: 600;
 }
 
 .addButton:hover {

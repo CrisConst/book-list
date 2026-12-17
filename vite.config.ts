@@ -11,7 +11,6 @@ const CONTENT_SECURITY_POLICY = [
   "form-action 'none'",
 ].join('; ');
 
-/** Build only: the dev server needs inline scripts and styles for hot reloading. */
 function contentSecurityPolicy(): Plugin {
   return {
     name: 'content-security-policy',
@@ -34,16 +33,10 @@ export default defineConfig({
   test: {
     environment: 'jsdom',
     setupFiles: ['./src/test/setup.ts'],
-    restoreMocks: true,
     coverage: {
       provider: 'v8',
       include: ['src/**/*.{ts,tsx}'],
-      exclude: [
-        'src/**/*.test.{ts,tsx}',
-        'src/test/**',
-        'src/main.tsx',
-        'src/**/data/**',
-      ],
+      exclude: ['src/test/**', 'src/main.tsx', 'src/**/data/**'],
       reporter: ['text', 'html'],
       thresholds: { 100: true },
     },

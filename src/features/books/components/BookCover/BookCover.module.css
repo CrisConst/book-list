@@ -1,7 +1,5 @@
 .cover {
   display: block;
-  flex: none;
-  align-self: flex-start;
   width: 6rem;
   aspect-ratio: 2 / 3;
   border-radius: calc(var(--radius) / 2);

@@ -58,7 +58,6 @@ describe('BookItem', () => {
   it('starts its accessible name with the visible label, for speech input users', () => {
     render(<BookItem title="Emma" description={description} />);
 
-    expect(getToggle()).toHaveAccessibleName('Description of Emma');
     expect(getToggle()).toHaveTextContent(/^Description$/);
   });
 

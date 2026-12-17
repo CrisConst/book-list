@@ -1,6 +1,6 @@
 import { render, screen } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
-import { describe, expect, it, vi } from 'vitest';
+import { describe, expect, it } from 'vitest';
 import type { Book } from '../../types';
 import { BookLibrary } from './BookLibrary';
 
@@ -11,9 +11,9 @@ const initialBooks: readonly Book[] = [
 
 function setup() {
   const user = userEvent.setup();
-  const getNewBook = vi.fn((addedCount: number) => ({
+  const getNewBook = (addedCount: number) => ({
     title: `New book ${String(addedCount + 1)}`,
-  }));
+  });
   render(<BookLibrary initialBooks={initialBooks} getNewBook={getNewBook} />);
 
   return { user, addButton: screen.getByRole('button', { name: 'Add new book' }) };

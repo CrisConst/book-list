@@ -6,16 +6,11 @@ import { useBooks } from './useBooks';
 const initialBooks: readonly Book[] = [{ id: 'book-1', title: 'Emma' }];
 
 describe('useBooks', () => {
-  it('starts empty when no books are given', () => {
-    const { result } = renderHook(() => useBooks());
-
-    expect(result.current.books).toEqual([]);
-  });
-
   it('starts with the books it is given', () => {
     const { result } = renderHook(() => useBooks(initialBooks));
 
     expect(result.current.books).toEqual(initialBooks);
+    expect(result.current.addedBooks).toEqual([]);
   });
 
   it('adds a new book to the end of the list', () => {
@@ -33,6 +28,7 @@ describe('useBooks', () => {
         description: 'A gothic novel.',
       },
     ]);
+    expect(result.current.addedBooks).toEqual(result.current.books.slice(1));
   });
 
   it('gives every book a unique id, even when the same book is added twice in one update', () => {

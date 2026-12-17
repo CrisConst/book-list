@@ -5,15 +5,12 @@ import styles from './BookLibrary.module.css';
 
 export interface BookLibraryProps {
   readonly initialBooks: readonly Book[];
-  /** Supplies the next book to add. `addedCount` is how many have been added so far. */
   readonly getNewBook: (addedCount: number) => NewBook;
 }
 
 export function BookLibrary({ initialBooks, getNewBook }: BookLibraryProps) {
-  const { books, addBook } = useBooks(initialBooks);
-
-  const addedCount = books.length - initialBooks.length;
-  const lastAddedBook = addedCount > 0 ? books.at(-1) : undefined;
+  const { books, addedBooks, addBook } = useBooks(initialBooks);
+  const lastAddedBook = addedBooks.at(-1);
 
   return (
     <div className={styles.library}>
@@ -22,12 +19,11 @@ export function BookLibrary({ initialBooks, getNewBook }: BookLibraryProps) {
           type="button"
           className={styles.addButton}
           onClick={() => {
-            addBook(getNewBook(addedCount));
+            addBook(getNewBook(addedBooks.length));
           }}
         >
           Add new book
         </button>
-        {/* Always rendered: screen readers only announce changes to an existing region. */}
         <p role="status" className={styles.status}>
           {lastAddedBook &&
             `Added ${lastAddedBook.title}. The list now has ${String(books.length)} books.`}

@@ -23,7 +23,6 @@ export function BookItem({ title, description, imageUrl }: BookItemProps) {
 
         {hasDescription ? (
           <>
-            {/* The label stays the same in both states: aria-expanded conveys the change. */}
             <button
               type="button"
               className={styles.toggle}
@@ -36,7 +35,6 @@ export function BookItem({ title, description, imageUrl }: BookItemProps) {
             >
               Description
             </button>
-            {/* Hidden rather than removed, so aria-controls always points at an element. */}
             <p id={descriptionId} className={styles.description} hidden={!isExpanded}>
               {description}
             </p>

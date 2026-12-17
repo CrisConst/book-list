@@ -1,6 +1,5 @@
 import type { Book, NewBook } from '../types';
 
-/** Covers each state the UI has to handle, so all of them are visible on first load. */
 export const mockBooks: readonly Book[] = [
   {
     id: 'book-1',
@@ -10,14 +9,12 @@ export const mockBooks: readonly Book[] = [
     imageUrl: '/covers/pride-and-prejudice.svg',
   },
   {
-    // No image: shows the placeholder cover.
     id: 'book-2',
     title: 'Frankenstein',
     description:
       'A young scientist creates a living being and refuses to take care of it.',
   },
   {
-    // The file does not exist: shows the "Image unavailable" message.
     id: 'book-3',
     title: 'Moby-Dick',
     description:
@@ -25,7 +22,6 @@ export const mockBooks: readonly Book[] = [
     imageUrl: '/covers/missing-file.svg',
   },
   {
-    // No description: shows no toggle.
     id: 'book-4',
     title: 'The Time Machine',
     imageUrl: '/covers/the-time-machine.svg',
@@ -52,7 +48,6 @@ const newMockBooks: readonly NewBook[] = [
   },
 ];
 
-/** Returns the mock book for the nth click of the add button, starting again at the end. */
 export function getNewMockBook(index: number): NewBook {
   return newMockBooks[index % newMockBooks.length] ?? FALLBACK_BOOK;
 }

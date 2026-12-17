@@ -13,10 +13,3 @@ Each stage ends with `npm run check` passing and one commit.
 | 7     | Security policy, CI, coverage threshold, README | Done   | 47    |
 
 "Tests" is the running total after the stage.
-
-## Decisions made along the way
-
-- The add button adds the next mock book on each click. A form was left out because the
-  brief does not ask for one.
-- ESLint stays on 9.39.5, which npm marks as no longer supported, because
-  `eslint-plugin-jsx-a11y` does not support ESLint 10 yet.

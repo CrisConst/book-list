@@ -3,7 +3,6 @@
   gap: 1rem;
   margin: 0;
   padding: 0;
-  /* An empty string, not "none": Safari stops announcing a list when it is "none". */
   list-style-type: '';
 }
 

@@ -1,6 +1,7 @@
 import { fireEvent, render, screen } from '@testing-library/react';
 import { describe, expect, it } from 'vitest';
 import { BookCover } from './BookCover';
+import placeholderUrl from './placeholder.svg?no-inline';
 
 const coverUrl = 'https://example.com/emma.jpg';
 
@@ -25,10 +26,7 @@ describe('BookCover', () => {
     (imageUrl) => {
       render(<BookCover title="Emma" imageUrl={imageUrl} />);
 
-      expect(screen.getByRole('presentation')).toHaveAttribute(
-        'src',
-        '/covers/placeholder.svg',
-      );
+      expect(screen.getByRole('presentation')).toHaveAttribute('src', placeholderUrl);
       expect(screen.queryByText('Image unavailable')).not.toBeInTheDocument();
     },
   );

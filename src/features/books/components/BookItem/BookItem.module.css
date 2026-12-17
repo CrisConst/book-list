@@ -1,0 +1,20 @@
+.item {
+  display: flex;
+  gap: 1rem;
+}
+
+.content {
+  flex: 1;
+  min-width: 0;
+}
+
+.title {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+.description,
+.noDescription {
+  margin: 0;
+  overflow-wrap: anywhere;
+}

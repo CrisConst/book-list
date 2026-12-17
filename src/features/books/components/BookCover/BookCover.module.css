@@ -1,0 +1,14 @@
+.cover {
+  display: block;
+  width: 6rem;
+  aspect-ratio: 2 / 3;
+  object-fit: cover;
+}
+
+.message {
+  composes: cover;
+  display: grid;
+  place-items: center;
+  margin: 0;
+  text-align: center;
+}

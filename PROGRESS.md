@@ -6,7 +6,7 @@ Each stage ends with `npm run check` passing and one commit.
 | ----- | ----------------------------------------------- | ------- | ----- |
 | 1     | Project setup: Vite, TypeScript, ESLint, Vitest | Done    | 1     |
 | 2     | Book type, mock data, `useBooks` hook           | Done    | 6     |
-| 3     | `BookCover` and image URL checks                | Pending |       |
+| 3     | `BookCover` and image URL checks                | Done    | 28    |
 | 4     | `BookItem` and description toggle               | Pending |       |
 | 5     | `BookList`, `BookLibrary` and add button        | Pending |       |
 | 6     | Styling and WCAG 2.2 AA                         | Pending |       |
